@@ -1,0 +1,15 @@
+[theme]
+# Tam siyah arka plan + beyaz yazi — maksimum kontrast
+base = "dark"
+primaryColor = "#10b981"              # saha yesili aksan
+backgroundColor = "#000000"           # tam siyah canvas
+secondaryBackgroundColor = "#0d0d0d"  # hafif fark — kart/sidebar
+textColor = "#ffffff"                 # beyaz text
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
